@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayank Singh | MBA Portfolio — Strategy, Marketing & AI Analytics</title>
+  <meta name="description" content="MBA & BBA-IBM portfolio of Mayank Singh — specializing in Business Strategy, Marketing Management, Predictive Analytics, and AI Workflows." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="portfolio-app" id="portfolioApp">
+    <!-- Subtle Entrance Preloader -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+      <div class="preloader-inner">
+        <div class="preloader-badge">MS</div>
+        <div class="preloader-bar"><span></span></div>
+      </div>
+    </div>
+
+    <!-- Ambient Floating Background & Geometric SVG Shapes -->
+    <div class="ambient-bg" aria-hidden="true">
+      <div class="orb orb-peach"></div>
+      <div class="orb orb-lavender"></div>
+      <div class="orb orb-emerald"></div>
+
+      <svg class="geo-svg geo-orbital-1" viewBox="0 0 320 320" fill="none">
+        <circle cx="160" cy="160" r="142" stroke="currentColor" stroke-width="1.4" stroke-dasharray="7 9" />
+        <circle cx="160" cy="18" r="5" fill="currentColor" />
+      </svg>
+
+      <svg class="geo-svg geo-orbital-2" viewBox="0 0 260 260" fill="none">
+        <circle cx="130" cy="130" r="110" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 8" />
+        <polygon points="130,12 198,62 172,142 88,142 62,62" stroke="currentColor" stroke-width="1.2" fill="none" opacity="0.5" />
+      </svg>
+
+      <svg class="geo-svg geo-pentagon" viewBox="0 0 120 120" fill="none">
+        <polygon points="60,8 110,44 91,102 29,102 10,44" stroke="currentColor" stroke-width="1.8" />
+      </svg>
+
+      <svg class="geo-svg geo-wave" viewBox="0 0 600 180" fill="none">
+        <path class="dashed-flow" d="M10 120 C 120 20, 240 160, 360 70 S 510 30, 590 100" stroke="currentColor" stroke-width="1.6" stroke-dasharray="8 8" />
+      </svg>
+    </div>
+
+    <!-- Fixed Top Navigation Bar -->
+    <header class="topbar" id="topbar">
+      <div class="topbar-inner">
+        <a href="#home" class="brand-heading">
+          <span class="brand-dot"></span>
+          <span>Mayank Singh</span>
+        </a>
+
+        <nav class="navbar" aria-label="Primary navigation">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#publications" class="nav-link">Publications</a>
+          <a href="#achievements" class="nav-link">Achievements</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="topbar-actions">
+          <button type="button" class="nav-theme-btn btn-spread" id="themeToggle" aria-label="Toggle dark mode" aria-pressed="false">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </button>
+
+          <button type="button" class="nav-toggle btn-spread" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div class="mobile-nav" id="mobileNav" hidden>
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#experience" class="mobile-nav-link">Experience</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#publications" class="mobile-nav-link">Publications</a>
+        <a href="#achievements" class="mobile-nav-link">Achievements</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </div>
+    </header>
+
+    <!-- Main Content Stack -->
+    <main class="content">
+      <!-- 1. HERO SECTION -->
+      <section id="home" class="section hero-section">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <div class="hero-badges">
+              <span class="hero-domain-badge badge-strategy">
+                <span class="badge-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </span>
+                Strategy
+              </span>
+              <span class="hero-domain-badge badge-marketing">
+                <span class="badge-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                </span>
+                Marketing
+              </span>
+              <span class="hero-domain-badge badge-data">
+                <span class="badge-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                </span>
+                Analytics
+              </span>
+              <span class="hero-domain-badge badge-ai">
+                <span class="badge-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="12" cy="12" r="3"/></svg>
+                </span>
+                AI &amp; Ops
+              </span>
+            </div>
+
+            <h1 class="hero-title">Mayank <span>Singh</span></h1>
+            <h2 class="hero-subtitle">MBA Student · International Business, Marketing &amp; AI Analytics</h2>
+
+            <p class="hero-bio">
+              Motivated MBA scholar &amp; BBA-IBM graduate bridging global business strategy, brand management,
+              industrial operations, and AI-driven analytics. Certified by IBM and EY across Predictive Modeling,
+              Data Visualization, Enterprise Design Thinking, and Agentic AI, with published research in JETIR.
+            </p>
+
+            <div class="hero-ctas">
+              <a href="#projects" class="btn-primary btn-spread">
+                <span>Explore Projects</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <button type="button" class="btn-outline btn-spread" id="openResumeBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                <span>View Resume</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-right">
+            <div class="hero-portrait-wrap">
+              <div class="portrait-orbit" aria-hidden="true"></div>
+              <div class="portrait-frame">
+                <img
+                  src="WhatsApp%20Image%202026-12-01%20at%208.04.53%20PM.jpeg"
+                  alt="Portrait of Mayank Singh in business suit"
+                  class="hero-portrait"
+                />
+              </div>
+              <div class="portrait-pill">
+                <span class="pill-dot"></span>
+                <span>15+ IBM &amp; EY Credentials</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT & ACADEMIC JOURNEY -->
+      <section id="about" class="section">
+        <div class="section-header">
+          <span class="section-eyebrow">Profile &amp; Education</span>
+          <h2 class="section-title">About &amp; Academic Journey</h2>
+          <p class="section-subtitle">Combining management rigor, market research, and modern AI tools for measurable business impact.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left Card: About Me -->
+          <article class="surface-card about-card">
+            <h3 class="card-heading">About Me</h3>
+            <p class="card-body">
+              I am a detail-oriented MBA student with a strong foundation in International Business Management (BBA-IBM,
+              United University). My work focuses on turning market research, consumer insights, and operational data
+              into clear growth strategies for competitive organizations.
+            </p>
+            <p class="card-body">
+              Through hands-on manufacturing and marketing exposure at Rayana Paper Board Industries, a Business
+              Development Trainee selection at Stout Web (TraviYo), and 15+ industry credentials from IBM, EY, and BSE,
+              I bridge classic business management with Python analytics, Enterprise Design Thinking, and Agentic AI.
+            </p>
+
+            <h4 class="pillars-heading">Core Strategic Pillars</h4>
+            <div class="pillars-grid">
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M16 8l-4 4-4-2-4 6"/></svg>
+                </div>
+                <div>
+                  <h5>Marketing &amp; Brand Growth</h5>
+                  <p>Market research, B2B outreach &amp; digital brand positioning</p>
+                </div>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 15l3-3 3 2 4-5"/></svg>
+                </div>
+                <div>
+                  <h5>Data &amp; AI Analytics</h5>
+                  <p>Python, predictive modeling &amp; AI-assisted spreadsheets</p>
+                </div>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+                </div>
+                <div>
+                  <h5>Operations &amp; Quality</h5>
+                  <p>Procurement, supply chain coordination &amp; QC testing</p>
+                </div>
+              </div>
+
+              <div class="pillar-card">
+                <div class="pillar-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a7 7 0 0 1 7 7c0 2.5-1.3 4.7-3.2 6l-.8 3H9l-.8-3A7 7 0 0 1 12 2z"/><line x1="9" y1="21" x2="15" y2="21"/></svg>
+                </div>
+                <div>
+                  <h5>Enterprise Design Thinking</h5>
+                  <p>Human-centered problem solving &amp; UX strategy</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Card: Academic Journey -->
+          <article class="surface-card timeline-card">
+            <h3 class="card-heading">Academic Journey</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-date">2026 – Present</span>
+                    <span class="timeline-badge">MBA Track</span>
+                  </div>
+                  <h4>Master of Business Administration (MBA)</h4>
+                  <p class="timeline-org">Marketing, Strategy &amp; Business Analytics Focus</p>
+                  <p class="timeline-desc">Advancing executive competencies in global strategy, financial decision-making, and enterprise AI adoption.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-date">2023 – 2026</span>
+                    <span class="timeline-badge">BBA – IBM</span>
+                  </div>
+                  <h4>Bachelor of Business Administration (IBM)</h4>
+                  <p class="timeline-org">United University, Prayagraj · ID: UU230510021</p>
+                  <p class="timeline-desc">Specialized in International Business Management, marketing, operations, and IBM data science coursework.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-date">2022 – 2023</span>
+                    <span class="timeline-badge">Intermediate</span>
+                  </div>
+                  <h4>Higher Secondary Certificate (XII)</h4>
+                  <p class="timeline-org">Govt U M V Beili Bahadurpur, Basti</p>
+                  <p class="timeline-desc">Completed senior secondary education with analytical and quantitative foundation.</p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <div class="timeline-top">
+                    <span class="timeline-date">2019 – 2020</span>
+                    <span class="timeline-badge">High School</span>
+                  </div>
+                  <h4>Secondary School Certificate (X)</h4>
+                  <p class="timeline-org">Blooming Buds Academy, Sant Kabir Nagar</p>
+                  <p class="timeline-desc">Strong academic base in mathematics, communication, and co-curricular leadership.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. PROFESSIONAL EXPERIENCE (AUTO-ROTATING CAROUSEL) -->
+      <section id="experience" class="section">
+        <div class="section-header">
+          <span class="section-eyebrow">Industry Exposure</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-subtitle">Practical execution across B2B business development, manufacturing operations, and marketing management.</p>
+        </div>
+
+        <div class="exp-carousel" id="expCarousel" role="region" aria-label="Professional experience carousel">
+          <div class="exp-slides-track" id="expTrack">
+            <!-- Slide 1: Stout Web / TraviYo -->
+            <article class="surface-card exp-slide is-active" data-slide="0">
+              <div class="exp-split">
+                <div class="exp-visual">
+                  <div class="exp-visual-card">
+                    <svg class="exp-svg" viewBox="0 0 340 240" fill="none" aria-hidden="true">
+                      <rect x="20" y="20" width="300" height="200" rx="18" fill="var(--panel-bg)" stroke="var(--card-border)" stroke-width="1.5"/>
+                      <line x1="48" y1="176" x2="292" y2="176" stroke="var(--card-border)" stroke-width="2"/>
+                      <rect class="bar-anim b1" x="62" y="130" width="32" height="46" rx="6" fill="#fed7aa"/>
+                      <rect class="bar-anim b2" x="114" y="106" width="32" height="70" rx="6" fill="#fdba74"/>
+                      <rect class="bar-anim b3" x="166" y="84" width="32" height="92" rx="6" fill="#fb923c"/>
+                      <rect class="bar-anim b4" x="218" y="56" width="32" height="120" rx="6" fill="#d55d1d"/>
+                      <path d="M74 120 L130 96 L182 72 L234 44 L274 36" stroke="#047857" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                      <circle cx="274" cy="36" r="6" fill="#047857"/>
+                      <rect x="52" y="34" width="128" height="26" rx="13" fill="var(--card-bg)" stroke="var(--card-border)"/>
+                      <circle cx="68" cy="47" r="4" fill="#d55d1d"/>
+                      <text x="80" y="51" font-size="11" font-weight="700" fill="var(--text-primary)">Growth &amp; PPO Track</text>
+                    </svg>
+                    <div class="exp-domain-pill">Domain: B2B SaaS &amp; Travel Tech</div>
+                  </div>
+                </div>
+
+                <div class="exp-details">
+                  <div class="exp-header">
+                    <div>
+                      <span class="exp-period">Selected · Feb 2026 (3-Month Track + PPO)</span>
+                      <h3>Stout Web Private Limited (TraviYo)</h3>
+                      <p class="exp-role">Business Development Trainee · New Delhi / Remote</p>
+                    </div>
+                    <button type="button" class="btn-outline btn-sm btn-spread doc-trigger"
+                      data-doc-type="pdf"
+                      data-doc-src="MAYANK-OFFER-LETTER%20(1).pdf"
+                      data-doc-title="Offer Letter — Stout Web Pvt. Ltd. (TraviYo)">
+                      View Offer Letter
+                    </button>
+                  </div>
+
+                  <div class="exp-overview">
+                    <strong>Overview:</strong> Selected for the Business Development Trainee role at TraviYo (Stout Web Pvt. Ltd.) on a performance-linked Pre-Placement Offer (PPO) pathway focusing on client acquisition and commercial growth.
+                  </div>
+
+                  <ul class="exp-bullets">
+                    <li>Spearheading B2B prospect research, lead qualification, and outbound client outreach for travel-tech solutions.</li>
+                    <li>Supporting consultative product demonstrations and tailored pitch alignment for client retention.</li>
+                    <li>Tracking conversion funnels, pipeline velocity, and performance-based revenue targets.</li>
+                    <li>Collaborating with sales and onboarding teams to translate customer feedback into actionable insights.</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 2: Rayana Paper Board Industries -->
+            <article class="surface-card exp-slide" data-slide="1">
+              <div class="exp-split">
+                <div class="exp-visual">
+                  <div class="exp-visual-card">
+                    <svg class="exp-svg" viewBox="0 0 340 240" fill="none" aria-hidden="true">
+                      <rect x="20" y="20" width="300" height="200" rx="18" fill="var(--panel-bg)" stroke="var(--card-border)" stroke-width="1.5"/>
+                      <circle cx="110" cy="116" r="52" stroke="#d55d1d" stroke-width="10" stroke-dasharray="220 110"/>
+                      <circle cx="110" cy="116" r="34" fill="var(--card-bg)" stroke="var(--card-border)"/>
+                      <text x="90" y="121" font-size="13" font-weight="800" fill="var(--text-primary)">QC + Ops</text>
+                      <rect x="188" y="54" width="110" height="28" rx="8" fill="var(--card-bg)" stroke="var(--card-border)"/>
+                      <text x="200" y="72" font-size="10.5" font-weight="600" fill="var(--text-secondary)">Raw Procurement</text>
+                      <rect x="188" y="96" width="110" height="28" rx="8" fill="var(--card-bg)" stroke="var(--card-border)"/>
+                      <text x="200" y="114" font-size="10.5" font-weight="600" fill="var(--text-secondary)">Pulp &amp; Boiler Plant</text>
+                      <rect x="188" y="138" width="110" height="28" rx="8" fill="var(--card-bg)" stroke="var(--card-border)"/>
+                      <text x="200" y="156" font-size="10.5" font-weight="600" fill="var(--text-secondary)">B2B Sales &amp; Supply</text>
+                    </svg>
+                    <div class="exp-domain-pill">Domain: Manufacturing, Ops &amp; Marketing</div>
+                  </div>
+                </div>
+
+                <div class="exp-details">
+                  <div class="exp-header">
+                    <div>
+                      <span class="exp-period">01 Jun 2025 – 31 Jul 2025</span>
+                      <h3>Rayana Paper Board Industries Limited</h3>
+                      <p class="exp-role">Marketing, Production, Operations &amp; Quality Intern · Sant Kabir Nagar</p>
+                    </div>
+                    <button type="button" class="btn-outline btn-sm btn-spread doc-trigger"
+                      data-doc-type="image"
+                      data-doc-src="WhatsApp%20Image%202026-11-30%20at%2011.05.30%20PM%20(2).jpeg"
+                      data-doc-title="Summer Training Certificate — Rayana Paper Board Industries Ltd.">
+                      View Certificate
+                    </button>
+                  </div>
+
+                  <div class="exp-overview">
+                    <strong>Overview:</strong> Completed an intensive 2-month cross-functional summer training spanning marketing management, procurement, production workflows, HR coordination, and industrial quality assurance.
+                  </div>
+
+                  <ul class="exp-bullets">
+                    <li>Observed raw material purchasing, vendor coordination, and inbound supply chain planning for paper production.</li>
+                    <li>Analyzed pulp mill operations, boiler plant management, and end-to-end paper manufacturing workflows.</li>
+                    <li>Assisted in finished-goods quality testing standards and customer engagement for regional B2B distribution.</li>
+                    <li>Applied cross-team coordination and managerial problem solving across floor operations and marketing.</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Vertical Dots & Progress Controls -->
+          <div class="exp-controls">
+            <button type="button" class="exp-pause-btn" id="expToggleBtn" aria-label="Pause auto-rotation" title="Pause / Resume">
+              <span id="expToggleIcon">❚❚</span>
+            </button>
+            <div class="exp-dots" role="tablist" aria-label="Experience slides">
+              <button type="button" class="exp-dot active" data-target="0" aria-label="Show Stout Web experience" aria-selected="true"></button>
+              <button type="button" class="exp-dot" data-target="1" aria-label="Show Rayana Paper Board experience" aria-selected="false"></button>
+            </div>
+            <div class="exp-progress"><span id="expProgressFill"></span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. FEATURED PROJECTS (FULL-BLEED HORIZONTAL SLIDER) -->
+      <section id="projects" class="section section-projects">
+        <div class="section-header projects-header">
+          <div>
+            <span class="section-eyebrow">Applied Business &amp; Analytics</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Strategic research, predictive analytics, AI automation, and operational case studies.</p>
+          </div>
+          <div class="slider-nav-btns">
+            <button type="button" class="slider-btn btn-spread" id="projPrev" aria-label="Scroll projects left">‹</button>
+            <button type="button" class="slider-btn btn-spread" id="projNext" aria-label="Scroll projects right">›</button>
+          </div>
+        </div>
+
+        <div class="projects-slider-fullbleed" id="projectsSlider">
+          <div class="projects-track">
+            <!-- Project 1 -->
+            <article class="project-card">
+              <div class="project-cover">
+                <svg class="project-svg" viewBox="0 0 320 175" fill="none">
+                  <rect width="320" height="175" fill="#fff3e0"/>
+                  <circle cx="268" cy="36" r="46" fill="#fed7aa" opacity="0.7"/>
+                  <rect x="24" y="28" width="160" height="118" rx="12" fill="#ffffff" stroke="#ebdcc5"/>
+                  <rect x="38" y="44" width="60" height="10" rx="5" fill="#d55d1d"/>
+                  <rect x="38" y="64" width="130" height="8" rx="4" fill="#e2e8f0"/>
+                  <rect x="38" y="80" width="108" height="8" rx="4" fill="#e2e8f0"/>
+                  <path d="M40 128 L75 108 L108 116 L142 94 L168 98" stroke="#047857" stroke-width="3" stroke-linecap="round"/>
+                  <rect x="198" y="54" width="98" height="72" rx="12" fill="#ffffff" stroke="#fed7aa"/>
+                  <text x="214" y="86" font-size="18" font-weight="800" fill="#d55d1d">JETIR</text>
+                  <text x="214" y="106" font-size="10.5" font-weight="600" fill="#475569">Published Study</text>
+                </svg>
+                <div class="project-cover-overlay">
+                  <button type="button" class="btn-primary btn-sm btn-spread project-open-btn" data-project="0">View Case Study</button>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-badge">Research Lead · JETIR Journal</span>
+                <h3>Digital Marketing &amp; Social Media Impact Analysis</h3>
+                <ul class="project-bullets">
+                  <li>Evaluated multi-channel social media funnels and consumer engagement drivers.</li>
+                  <li>Benchmarked digital brand awareness strategies for emerging SMEs.</li>
+                  <li>Published peer-reviewed findings in JETIR International Journal.</li>
+                </ul>
+                <div class="project-tags">
+                  <span>Digital Marketing</span>
+                  <span>Market Research</span>
+                  <span>Brand Strategy</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card">
+              <div class="project-cover">
+                <svg class="project-svg" viewBox="0 0 320 175" fill="none">
+                  <rect width="320" height="175" fill="#ecfdf5"/>
+                  <circle cx="52" cy="145" r="42" fill="#a7f3d0" opacity="0.65"/>
+                  <rect x="28" y="26" width="264" height="122" rx="14" fill="#ffffff" stroke="#bbf7d0"/>
+                  <path d="M52 122 C96 116, 124 72, 166 84 S 230 42, 268 48" stroke="#047857" stroke-width="3.2" stroke-linecap="round"/>
+                  <circle cx="166" cy="84" r="5" fill="#d55d1d"/>
+                  <circle cx="268" cy="48" r="5" fill="#047857"/>
+                  <rect x="46" y="40" width="96" height="22" rx="11" fill="#ecfdf5"/>
+                  <text x="58" y="55" font-size="10.5" font-weight="700" fill="#047857">IBM PA0101EN</text>
+                </svg>
+                <div class="project-cover-overlay">
+                  <button type="button" class="btn-primary btn-sm btn-spread project-open-btn" data-project="1">View Case Study</button>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-badge">IBM Certified · Nov 2025</span>
+                <h3>Predictive Modeling &amp; Business Intelligence Suite</h3>
+                <ul class="project-bullets">
+                  <li>Built regression and forecasting pipelines using Python for Data Science.</li>
+                  <li>Created executive KPI visual dashboards with IBM DV0101EN techniques.</li>
+                  <li>Translated quantitative trends into demand and risk recommendations.</li>
+                </ul>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>Predictive Modeling</span>
+                  <span>Data Viz</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card">
+              <div class="project-cover">
+                <svg class="project-svg" viewBox="0 0 320 175" fill="none">
+                  <rect width="320" height="175" fill="#f5f3ff"/>
+                  <rect x="26" y="26" width="268" height="122" rx="14" fill="#ffffff" stroke="#ddd6fe"/>
+                  <rect x="44" y="44" width="70" height="24" rx="6" fill="#ede9fe"/>
+                  <rect x="124" y="44" width="70" height="24" rx="6" fill="#fef3c7"/>
+                  <rect x="204" y="44" width="70" height="24" rx="6" fill="#dcfce7"/>
+                  <rect x="44" y="80" width="230" height="16" rx="4" fill="#f1f5f9"/>
+                  <rect x="44" y="104" width="180" height="16" rx="4" fill="#f1f5f9"/>
+                  <text x="54" y="60" font-size="10" font-weight="700" fill="#6d28d9">Agentic AI</text>
+                  <text x="134" y="60" font-size="10" font-weight="700" fill="#b45309">Excel AI</text>
+                  <text x="215" y="60" font-size="10" font-weight="700" fill="#047857">Prompts</text>
+                </svg>
+                <div class="project-cover-overlay">
+                  <button type="button" class="btn-primary btn-sm btn-spread project-open-btn" data-project="2">View Case Study</button>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-badge">EY AI Suite · Nov 2026</span>
+                <h3>Agentic AI &amp; Spreadsheet Automation Playbook</h3>
+                <ul class="project-bullets">
+                  <li>Designed structured prompt frameworks for financial and operations spreadsheets.</li>
+                  <li>Evaluated Responsible AI governance and cybersecurity safeguards in workflows.</li>
+                  <li>Reduced manual reporting turnaround via repeatable AI productivity templates.</li>
+                </ul>
+                <div class="project-tags">
+                  <span>Agentic AI</span>
+                  <span>AI in Spreadsheets</span>
+                  <span>Prompt Engineering</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="project-card">
+              <div class="project-cover">
+                <svg class="project-svg" viewBox="0 0 320 175" fill="none">
+                  <rect width="320" height="175" fill="#fff7ed"/>
+                  <circle cx="96" cy="88" r="38" stroke="#d55d1d" stroke-width="2.5" fill="#ffffff"/>
+                  <circle cx="160" cy="88" r="38" stroke="#7c3aed" stroke-width="2.5" fill="#ffffff" fill-opacity="0.7"/>
+                  <circle cx="224" cy="88" r="38" stroke="#047857" stroke-width="2.5" fill="#ffffff" fill-opacity="0.7"/>
+                  <text x="72" y="92" font-size="10.5" font-weight="700" fill="#d55d1d">Empathy</text>
+                  <text x="140" y="92" font-size="10.5" font-weight="700" fill="#7c3aed">Ideate</text>
+                  <text x="200" y="92" font-size="10.5" font-weight="700" fill="#047857">Prototype</text>
+                </svg>
+                <div class="project-cover-overlay">
+                  <button type="button" class="btn-primary btn-sm btn-spread project-open-btn" data-project="3">View Case Study</button>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-badge">IBM &amp; EY Practitioner</span>
+                <h3>Enterprise Design Thinking &amp; UX Journey Map</h3>
+                <ul class="project-bullets">
+                  <li>Applied IBM Enterprise Design Thinking Hills and empathy mapping.</li>
+                  <li>Mapped B2B customer friction points from discovery to onboarding.</li>
+                  <li>Prototyped intuitive service touchpoints aligned with UX/UI fundamentals.</li>
+                </ul>
+                <div class="project-tags">
+                  <span>Design Thinking</span>
+                  <span>UX/UI Strategy</span>
+                  <span>Customer Journey</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5 -->
+            <article class="project-card">
+              <div class="project-cover">
+                <svg class="project-svg" viewBox="0 0 320 175" fill="none">
+                  <rect width="320" height="175" fill="#f0fdf4"/>
+                  <rect x="28" y="48" width="76" height="76" rx="12" fill="#ffffff" stroke="#d55d1d"/>
+                  <rect x="122" y="48" width="76" height="76" rx="12" fill="#ffffff" stroke="#047857"/>
+                  <rect x="216" y="48" width="76" height="76" rx="12" fill="#ffffff" stroke="#7c3aed"/>
+                  <path d="M104 86 H122 M198 86 H216" stroke="#334155" stroke-width="2" stroke-dasharray="4 3"/>
+                  <text x="41" y="90" font-size="10.5" font-weight="700" fill="#d55d1d">Sourcing</text>
+                  <text x="134" y="90" font-size="10.5" font-weight="700" fill="#047857">Mill &amp; QC</text>
+                  <text x="232" y="90" font-size="10.5" font-weight="700" fill="#7c3aed">Dispatch</text>
+                </svg>
+                <div class="project-cover-overlay">
+                  <button type="button" class="btn-primary btn-sm btn-spread project-open-btn" data-project="4">View Case Study</button>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-badge">Operations · Rayana Paper Board</span>
+                <h3>Industrial Supply Chain &amp; Quality Audit Map</h3>
+                <ul class="project-bullets">
+                  <li>Documented end-to-end raw material procurement to finished paper dispatch.</li>
+                  <li>Evaluated pulp mill, boiler operations, and batch quality testing checkpoints.</li>
+                  <li>Identified coordination touchpoints between production and regional sales.</li>
+                </ul>
+                <div class="project-tags">
+                  <span>Supply Chain</span>
+                  <span>Quality Control</span>
+                  <span>Operations Mgmt</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. RESEARCH & PUBLICATIONS -->
+      <section id="publications" class="section">
+        <div class="section-header">
+          <span class="section-eyebrow">Academic Contributions</span>
+          <h2 class="section-title">Research &amp; Publications</h2>
+          <p class="section-subtitle">Peer-reviewed business research and verified professional documentation.</p>
+        </div>
+
+        <article class="surface-card publication-card">
+          <div class="pub-preview-row">
+            <button type="button" class="pub-preview-btn btn-spread doc-trigger"
+              data-doc-type="pdf"
+              data-doc-src="new%20resume%20mayanksingh-1.pdf"
+              data-doc-title="Curriculum Vitae — Mayank Singh">
+              <span class="pub-preview-icon">PDF</span>
+              <span>
+                <strong>Curriculum Vitae &amp; Academic Dossier</strong>
+                <small>Click to inspect full resume PDF</small>
+              </span>
+            </button>
+
+            <button type="button" class="pub-preview-btn btn-spread doc-trigger"
+              data-doc-type="image"
+              data-doc-src="WhatsApp%20Image%202026-11-30%20at%2011.05.30%20PM%20(2).jpeg"
+              data-doc-title="Summer Training Certificate — Rayana Paper Board Industries">
+              <span class="pub-preview-icon">IMG</span>
+              <span>
+                <strong>Industrial Summer Training Proof</strong>
+                <small>Rayana Paper Board Industries Ltd. (2025)</small>
+              </span>
+            </button>
+          </div>
+
+          <div class="pub-content">
+            <span class="pub-journal-pill">Published Paper · JETIR Journal</span>
+            <h3>Digital Marketing and Social Media</h3>
+            <p class="pub-meta">Journal of Emerging Technologies and Innovative Research (JETIR) · Author: Mayank Singh</p>
+
+            <div class="pub-summary">
+              <h4>Summary</h4>
+              <p>
+                This research paper investigates how modern brands leverage social media ecosystems and data-driven
+                digital marketing strategies to accelerate customer acquisition, build brand loyalty, and optimize
+                return on marketing spend.
+              </p>
+              <p>
+                Drawing on emerging technology trends and consumer behavior frameworks, the study outlines actionable
+                adoption pathways for growing enterprises aiming to scale visibility and measurable engagement.
+              </p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 6. ACHIEVEMENTS & CERTIFICATIONS -->
+      <section id="achievements" class="section">
+        <div class="section-header">
+          <span class="section-eyebrow">Verified Credentials</span>
+          <h2 class="section-title">Achievements &amp; Certifications</h2>
+          <p class="section-subtitle">Competitions, leadership volunteering, and 15+ industry-verified certifications from EY, IBM, and BSE.</p>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- Left Card: Recognitions & Participations -->
+          <article class="surface-card recognitions-card">
+            <h3 class="card-heading">Recognitions &amp; Leadership</h3>
+
+            <div class="recognition-list">
+              <div class="recognition-item">
+                <div class="rec-icon">AI</div>
+                <div class="rec-body">
+                  <div class="rec-top">
+                    <h4>Prompt-a-Thon 2026 Hackathon</h4>
+                    <span class="rec-date">Sep 2026</span>
+                  </div>
+                  <p>Organized by Student Organisations GRIFFIN &amp; ATLANTA. Applied generative AI and prompt creativity under timed challenge constraints.</p>
+                  <button type="button" class="rec-link doc-trigger"
+                    data-doc-type="image"
+                    data-doc-src="WhatsApp%20Image%202026-11-30%20at%2011.05.30%20PM.jpeg"
+                    data-doc-title="Prompt-a-Thon 2026 Certificate — Mayank Singh">
+                    View Certificate →
+                  </button>
+                </div>
+              </div>
+
+              <div class="recognition-item">
+                <div class="rec-icon">₹</div>
+                <div class="rec-body">
+                  <div class="rec-top">
+                    <h4>BSE Quiz on Securities Market</h4>
+                    <span class="rec-date">Oct 2026</span>
+                  </div>
+                  <p>Certified by the BSE Investor Protection Fund (Bombay Stock Exchange) for capital markets &amp; investor literacy.</p>
+                  <button type="button" class="rec-link doc-trigger"
+                    data-doc-type="image"
+                    data-doc-src="WhatsApp%20Image%202026-11-30%20at%2011.05.29%20PM.jpeg"
+                    data-doc-title="BSE Quiz on Securities Market Certificate">
+                    View Certificate →
+                  </button>
+                </div>
+              </div>
+
+              <div class="recognition-item">
+                <div class="rec-icon">ECO</div>
+                <div class="rec-body">
+                  <div class="rec-top">
+                    <h4>Green Olympiad for Youth (GO4Youth)</h4>
+                    <span class="rec-date">2024</span>
+                  </div>
+                  <p>Endorsed by UGC, Ministry of Environment (MoEFCC), and Ministry of Education, Government of India.</p>
+                  <button type="button" class="rec-link doc-trigger"
+                    data-doc-type="image"
+                    data-doc-src="WhatsApp%20Image%202026-11-30%20at%2011.05.30%20PM%20(1).jpeg"
+                    data-doc-title="GO4Youth Orientation & Participation">
+                    View Credential →
+                  </button>
+                </div>
+              </div>
+
+              <div class="recognition-item">
+                <div class="rec-icon">★</div>
+                <div class="rec-body">
+                  <div class="rec-top">
+                    <h4>National Conferences &amp; FOCM Volunteering</h4>
+                    <span class="rec-date">2024 – 2025</span>
+                  </div>
+                  <p>Student Volunteer at National Conference on Sustainability &amp; Re-innovation (United University) and National Small Scale Industry Day (Craft the Country).</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Card: Scrollable Certificate Gallery -->
+          <article class="surface-card cert-gallery-card">
+            <div class="cert-header-row">
+              <h3 class="card-heading">Certificate Gallery</h3>
+              <span class="cert-count-pill">15 Verified</span>
+            </div>
+
+            <div class="cert-list" id="certList">
+              <!-- Populated cleanly via JS or static semantic items; let's render semantic cards directly in HTML for instant SEO/accessibility + JS preview binding -->
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ey">EY</span>
+                <div class="cert-info">
+                  <h4>Agentic AI eLearning Program</h4>
+                  <p>Ernst &amp; Young Associates LLP · Nov 28, 2026 · ID: 7R153M5DOX3DX</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview Agentic AI certificate"
+                  data-doc-type="pdf" data-doc-src="Agentic%20AI-certificate.pdf" data-doc-title="EY — Agentic AI eLearning Certificate">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ey">EY</span>
+                <div class="cert-info">
+                  <h4>AI for Career Readiness</h4>
+                  <p>Ernst &amp; Young Associates LLP · Nov 29, 2026 · ID: AUIL72ZUZ64QM</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview AI for Career Readiness certificate"
+                  data-doc-type="pdf" data-doc-src="AI%20for%20Career%20Readiness-certificate.pdf" data-doc-title="EY — AI for Career Readiness Certificate">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ey">EY</span>
+                <div class="cert-info">
+                  <h4>AI In Spreadsheets</h4>
+                  <p>Ernst &amp; Young Associates LLP · Nov 25, 2026 · ID: UYQ9QXA9H2022</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview AI in Spreadsheets certificate"
+                  data-doc-type="pdf" data-doc-src="AI%20in%20Spreadsheets%20-certificate.pdf" data-doc-title="EY — AI In Spreadsheets Certificate">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ey">EY</span>
+                <div class="cert-info">
+                  <h4>Design Thinking &amp; UX/UI Fundamentals</h4>
+                  <p>Ernst &amp; Young Associates LLP · Nov 27, 2026 · ID: L64LQHLWZBF7D</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview Design Thinking and UX/UI certificate"
+                  data-doc-type="pdf" data-doc-src="Design%20Thinking%20%26%20UX_UI-certificate.pdf" data-doc-title="EY — Design Thinking & UX/UI Fundamentals Certificate">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ey">EY</span>
+                <div class="cert-info">
+                  <h4>Prompt Engineering for Study and Work</h4>
+                  <p>Ernst &amp; Young Associates LLP · Nov 25, 2026 · ID: PXEVY7Y0CNVR3</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview Prompt Engineering certificate"
+                  data-doc-type="pdf" data-doc-src="Prompt%20Engineering%20for%20Study%20and%20Work-certificate.pdf" data-doc-title="EY — Prompt Engineering Certificate">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ey">EY</span>
+                <div class="cert-info">
+                  <h4>Responsible AI and Ethics</h4>
+                  <p>Ernst &amp; Young Associates LLP · Nov 28, 2026 · ID: 0V39ZP7B7BGYD</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview Responsible AI certificate"
+                  data-doc-type="pdf" data-doc-src="Responsible%20AI%20%26%20Ethics-certificate.pdf" data-doc-title="EY — Responsible AI & Ethics Certificate">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ey">EY</span>
+                <div class="cert-info">
+                  <h4>AI for Productivity</h4>
+                  <p>Ernst &amp; Young Associates LLP · Nov 25, 2026 · ID: EV1C86XL2YB56</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview AI for Productivity certificate"
+                  data-doc-type="pdf" data-doc-src="AI%20for%20Productivity%20-certificate%20(1).pdf" data-doc-title="EY — AI for Productivity Certificate">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ey">EY</span>
+                <div class="cert-info">
+                  <h4>AI In Creativity</h4>
+                  <p>Ernst &amp; Young Associates LLP · Nov 26, 2026 · ID: XITNP6SC7HYM4</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview AI in Creativity certificate"
+                  data-doc-type="pdf" data-doc-src="AI%20Creativity%20-certificate.pdf" data-doc-title="EY — AI In Creativity Certificate">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ey">EY</span>
+                <div class="cert-info">
+                  <h4>AI Powered Cybersecurity</h4>
+                  <p>Ernst &amp; Young Associates LLP · Nov 26, 2026 · ID: 0VW3GS6GU6RY6</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview AI Powered Cybersecurity certificate"
+                  data-doc-type="pdf" data-doc-src="AI%20Powered%20Cybersecurity%20-certificate.pdf" data-doc-title="EY — AI Powered Cybersecurity Certificate">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ey">EY</span>
+                <div class="cert-info">
+                  <h4>Information &amp; Media Literacy</h4>
+                  <p>Ernst &amp; Young Associates LLP · Nov 27, 2026 · ID: 1MU6GXTQJEYE5</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview Information and Media Literacy certificate"
+                  data-doc-type="pdf" data-doc-src="Information%20%26%20Media%20Literacy-certificate.pdf" data-doc-title="EY — Information & Media Literacy Certificate">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ibm">IBM</span>
+                <div class="cert-info">
+                  <h4>Predictive Modeling Fundamentals I (PA0101EN)</h4>
+                  <p>IBM Skills Network &amp; United University · Nov 19, 2025</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview IBM Predictive Modeling certificate"
+                  data-doc-type="pdf" data-doc-src="IBM%20Skills%20Network%20PA0101EN%20Certificate%20%20United%20University.pdf" data-doc-title="IBM — Predictive Modeling Fundamentals I">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ibm">IBM</span>
+                <div class="cert-info">
+                  <h4>Python for Data Science (PY0101EN)</h4>
+                  <p>IBM Skills Network &amp; United University · Aug 13, 2025</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview IBM Python for Data Science certificate"
+                  data-doc-type="pdf" data-doc-src="IBM%20PY0101EN%20Certificate%20%20United%20University.pdf" data-doc-title="IBM — Python for Data Science">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ibm">IBM</span>
+                <div class="cert-info">
+                  <h4>Enterprise Design Thinking Practitioner</h4>
+                  <p>IBM Digital Badge · Feb 20, 2025</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview IBM Enterprise Design Thinking badge"
+                  data-doc-type="pdf" data-doc-src="IBMDesign20250222-26-y3o2xn%20-%20%23MAYANK%20SINGH.pdf" data-doc-title="IBM — Enterprise Design Thinking Practitioner">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-ibm">IBM</span>
+                <div class="cert-info">
+                  <h4>Data Visualization with Python (DV0101EN)</h4>
+                  <p>IBM Cognitive Class · Oct 17, 2024</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview IBM Data Visualization certificate"
+                  data-doc-type="pdf" data-doc-src="IBM%20DV0101EN%20Certificate%20%20Cognitive%20Class.pdf" data-doc-title="IBM — Data Visualization with Python">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+
+              <div class="cert-item">
+                <span class="cert-issuer issuer-bse">BSE</span>
+                <div class="cert-info">
+                  <h4>BSE Quiz on Securities Market</h4>
+                  <p>BSE Investor Protection Fund · Oct 2026</p>
+                </div>
+                <button type="button" class="cert-eye-btn btn-spread doc-trigger" aria-label="Preview BSE Quiz certificate"
+                  data-doc-type="image" data-doc-src="WhatsApp%20Image%202026-11-30%20at%2011.05.29%20PM.jpeg" data-doc-title="BSE — Certificate of Participation">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7. SKILLS & EXPERTISE (HORIZONTAL EXPANDABLE ACCORDION) -->
+      <section id="skills" class="section">
+        <div class="section-header">
+          <span class="section-eyebrow">Capability Matrix</span>
+          <h2 class="section-title">Skills &amp; Expertise</h2>
+          <p class="section-subtitle">Click any domain panel to inspect capabilities across strategy, analytics, AI, and leadership.</p>
+        </div>
+
+        <div class="skills-accordion" id="skillsAccordion">
+          <div class="skill-panel is-expanded" data-accent="orange" role="button" tabindex="0" aria-expanded="true">
+            <div class="skill-collapsed-label">
+              <span class="skill-count">6</span>
+              <span class="skill-vertical-title">Business &amp; Strategy</span>
+              <span class="skill-chevron">›</span>
+            </div>
+            <div class="skill-expanded-content">
+              <div class="skill-panel-head">
+                <span class="skill-pill">6 Competencies</span>
+                <h3>Business &amp; Strategy</h3>
+              </div>
+              <p class="skill-desc">Core management foundations bridging market intelligence, commercial execution, and operational discipline.</p>
+              <ul class="skill-items">
+                <li>International Business Management</li>
+                <li>Brand Management &amp; Positioning</li>
+                <li>Business Development &amp; B2B Sales</li>
+                <li>Supply Chain &amp; Procurement</li>
+                <li>Operations &amp; Quality Management</li>
+                <li>Global Market Research</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skill-panel" data-accent="purple" role="button" tabindex="0" aria-expanded="false">
+            <div class="skill-collapsed-label">
+              <span class="skill-count">6</span>
+              <span class="skill-vertical-title">AI &amp; Prompting</span>
+              <span class="skill-chevron">›</span>
+            </div>
+            <div class="skill-expanded-content">
+              <div class="skill-panel-head">
+                <span class="skill-pill">6 Competencies</span>
+                <h3>AI &amp; Prompting</h3>
+              </div>
+              <p class="skill-desc">EY-certified AI fluency for modern business analysis, spreadsheet automation, and ethical deployment.</p>
+              <ul class="skill-items">
+                <li>Agentic AI Workflows</li>
+                <li>Prompt Engineering (Study &amp; Work)</li>
+                <li>AI in Spreadsheets &amp; Reporting</li>
+                <li>AI for Productivity &amp; Creativity</li>
+                <li>Responsible AI &amp; Ethics</li>
+                <li>AI-Powered Cybersecurity Awareness</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skill-panel" data-accent="emerald" role="button" tabindex="0" aria-expanded="false">
+            <div class="skill-collapsed-label">
+              <span class="skill-count">6</span>
+              <span class="skill-vertical-title">Data &amp; Predictive ML</span>
+              <span class="skill-chevron">›</span>
+            </div>
+            <div class="skill-expanded-content">
+              <div class="skill-panel-head">
+                <span class="skill-pill">6 Competencies</span>
+                <h3>Data &amp; Predictive ML</h3>
+              </div>
+              <p class="skill-desc">IBM Skills Network training in Python data analysis, forecasting models, and decision visualization.</p>
+              <ul class="skill-items">
+                <li>Python for Data Science (IBM)</li>
+                <li>Predictive Modeling Fundamentals</li>
+                <li>Data Visualization in Python</li>
+                <li>Business Intelligence Concepts</li>
+                <li>Securities Market Literacy (BSE)</li>
+                <li>Quantitative Problem Solving</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skill-panel" data-accent="amber" role="button" tabindex="0" aria-expanded="false">
+            <div class="skill-collapsed-label">
+              <span class="skill-count">6</span>
+              <span class="skill-vertical-title">Marketing &amp; Growth</span>
+              <span class="skill-chevron">›</span>
+            </div>
+            <div class="skill-expanded-content">
+              <div class="skill-panel-head">
+                <span class="skill-pill">6 Competencies</span>
+                <h3>Marketing &amp; Growth</h3>
+              </div>
+              <p class="skill-desc">Research-backed digital marketing and client engagement skills tested in both academia and industry.</p>
+              <ul class="skill-items">
+                <li>Digital Marketing Strategy (JETIR)</li>
+                <li>Social Media Campaign Analysis</li>
+                <li>B2B Client Engagement</li>
+                <li>Lead Qualification &amp; Outreach</li>
+                <li>Customer Retention Support</li>
+                <li>Information &amp; Media Literacy</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skill-panel" data-accent="teal" role="button" tabindex="0" aria-expanded="false">
+            <div class="skill-collapsed-label">
+              <span class="skill-count">6</span>
+              <span class="skill-vertical-title">Design Thinking &amp; UX</span>
+              <span class="skill-chevron">›</span>
+            </div>
+            <div class="skill-expanded-content">
+              <div class="skill-panel-head">
+                <span class="skill-pill">6 Competencies</span>
+                <h3>Design Thinking &amp; UX</h3>
+              </div>
+              <p class="skill-desc">Certified practitioner methods for framing user problems, co-creating solutions, and mapping customer journeys.</p>
+              <ul class="skill-items">
+                <li>Enterprise Design Thinking (IBM)</li>
+                <li>UX/UI Fundamentals (EY)</li>
+                <li>Empathy &amp; Persona Mapping</li>
+                <li>Rapid Solution Ideation</li>
+                <li>Journey &amp; Process Mapping</li>
+                <li>Diploma in Computer Application</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skill-panel" data-accent="slate" role="button" tabindex="0" aria-expanded="false">
+            <div class="skill-collapsed-label">
+              <span class="skill-count">6</span>
+              <span class="skill-vertical-title">Leadership &amp; Power Skills</span>
+              <span class="skill-chevron">›</span>
+            </div>
+            <div class="skill-expanded-content">
+              <div class="skill-panel-head">
+                <span class="skill-pill">6 Competencies</span>
+                <h3>Leadership &amp; Power Skills</h3>
+              </div>
+              <p class="skill-desc">Interpersonal agility, stakeholder communication, and initiative demonstrated across conferences and teams.</p>
+              <ul class="skill-items">
+                <li>Executive &amp; Team Communication</li>
+                <li>Cross-Functional Leadership</li>
+                <li>Conference &amp; Event Volunteering</li>
+                <li>Analytical Critical Thinking</li>
+                <li>Adaptability Under Targets</li>
+                <li>Ethical Decision Making</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. CONTACT SECTION (CONCLUDING SECTION — NO SEPARATE FOOTER) -->
+      <section id="contact" class="section contact-section">
+        <div class="surface-card contact-wrapper">
+          <div class="contact-left">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2 class="contact-title">Let's build something <span>together</span></h2>
+            <p class="contact-copy">
+              Open to MBA summer internships, Business Analyst, Marketing &amp; Growth, and Strategy &amp; Operations
+              roles. Reach out directly via phone, email, or LinkedIn.
+            </p>
+
+            <div class="contact-cards">
+              <a href="tel:+917897312671" class="contact-card">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <small>Phone No</small>
+                  <strong>+91 7897312671</strong>
+                </div>
+              </a>
+
+              <a href="mailto:ms6969604@gmail.com" class="contact-card">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                <div>
+                  <small>Email ID</small>
+                  <strong>ms6969604@gmail.com</strong>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/mayank-singh-b6953b2b2" target="_blank" rel="noopener noreferrer" class="contact-card">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </span>
+                <div>
+                  <small>LinkedIn</small>
+                  <strong>linkedin.com/in/mayank-singh-b6953b2b2</strong>
+                </div>
+              </a>
+
+              <div class="contact-card contact-card-static">
+                <span class="contact-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <small>Location</small>
+                  <strong>Sant Kabir Nagar / Gorakhpur, UP</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Animated Custom SVG Illustration -->
+          <div class="contact-right" aria-hidden="true">
+            <svg class="contact-svg" viewBox="0 0 420 340" fill="none">
+              <!-- Soft backdrop -->
+              <ellipse cx="210" cy="296" rx="145" ry="20" fill="var(--panel-bg)" />
+
+              <!-- Floating Chat Bubbles -->
+              <g class="float-bubble-1">
+                <rect x="44" y="42" width="84" height="36" rx="14" fill="var(--card-bg)" stroke="var(--card-border)" stroke-width="1.5"/>
+                <circle class="dot-blink-1" cx="70" cy="60" r="3.5" fill="#d55d1d"/>
+                <circle class="dot-blink-2" cx="86" cy="60" r="3.5" fill="#d55d1d"/>
+                <circle class="dot-blink-3" cx="102" cy="60" r="3.5" fill="#d55d1d"/>
+              </g>
+
+              <g class="float-bubble-2">
+                <rect x="292" y="54" width="86" height="34" rx="14" fill="var(--card-bg)" stroke="var(--card-border)" stroke-width="1.5"/>
+                <path d="M312 71 L322 79 L342 63" stroke="#047857" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="350" y1="71" x2="364" y2="71" stroke="var(--text-subtle)" stroke-width="2.5" stroke-linecap="round"/>
+              </g>
+
+              <!-- Central Oversized Smartphone -->
+              <g class="phone-float">
+                <rect x="148" y="34" width="124" height="236" rx="24" fill="#1e293b" stroke="#d55d1d" stroke-width="2.5"/>
+                <rect x="158" y="52" width="104" height="198" rx="16" fill="var(--card-bg)"/>
+                <rect x="192" y="40" width="36" height="5" rx="2.5" fill="#475569"/>
+
+                <!-- Call Pulse Badge -->
+                <circle class="call-pulse" cx="210" cy="112" r="24" fill="#d55d1d" opacity="0.18"/>
+                <g class="tap-badge">
+                  <circle cx="210" cy="112" r="18" fill="#d55d1d"/>
+                  <path d="M204 106 C204 114, 210 119, 217 119 L219 115 L214 113 L212 115 C209 114, 208 112, 207 109 L209 107 L207 103 Z" fill="#ffffff"/>
+                </g>
+
+                <!-- Sliding Letter / Email Card -->
+                <g class="slide-letter">
+                  <rect x="172" y="150" width="76" height="48" rx="10" fill="var(--panel-bg)" stroke="#fed7aa" stroke-width="1.5"/>
+                  <polyline points="178,158 210,178 242,158" stroke="#d55d1d" stroke-width="2" fill="none"/>
+                </g>
+
+                <rect x="178" y="214" width="64" height="10" rx="5" fill="#e2e8f0"/>
+              </g>
+
+              <!-- Left Character -->
+              <g class="char-left">
+                <circle cx="102" cy="164" r="16" fill="#fed7aa" stroke="#d55d1d" stroke-width="1.6"/>
+                <path d="M84 226 C84 196, 120 196, 120 226 Z" fill="#d55d1d"/>
+                <rect x="90" y="226" width="10" height="54" rx="5" fill="#334155"/>
+                <rect x="104" y="226" width="10" height="54" rx="5" fill="#334155"/>
+                <path class="arm-wave" d="M114 202 L154 176" stroke="#fed7aa" stroke-width="8" stroke-linecap="round"/>
+              </g>
+
+              <!-- Right Character -->
+              <g class="char-right">
+                <circle cx="318" cy="168" r="16" fill="#fed7aa" stroke="#047857" stroke-width="1.6"/>
+                <path d="M300 228 C300 198, 336 198, 336 228 Z" fill="#047857"/>
+                <rect x="306" y="228" width="10" height="52" rx="5" fill="#334155"/>
+                <rect x="320" y="228" width="10" height="52" rx="5" fill="#334155"/>
+                <path class="arm-tilt" d="M306 204 L268 184" stroke="#fed7aa" stroke-width="8" stroke-linecap="round"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Document / Certificate / Case Study Modal -->
+    <div class="modal-backdrop" id="docModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-dialog" id="modalDialog">
+        <div class="modal-header">
+          <h3 id="modalTitle">Document Preview</h3>
+          <div class="modal-toolbar" id="imageToolbar" hidden>
+            <button type="button" class="tool-btn" id="zoomOutBtn" title="Zoom out" aria-label="Zoom out">−</button>
+            <button type="button" class="tool-btn" id="zoomInBtn" title="Zoom in" aria-label="Zoom in">+</button>
+            <button type="button" class="tool-btn" id="rotateLeftBtn" title="Rotate left" aria-label="Rotate left">↺</button>
+            <button type="button" class="tool-btn" id="rotateRightBtn" title="Rotate right" aria-label="Rotate right">↻</button>
+          </div>
+          <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+        </div>
+
+        <div class="modal-body" id="modalBody"></div>
+
+        <div class="modal-footer" id="modalFooter">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn-outline btn-sm btn-spread" id="modalOpenTab">Open in New Tab</a>
+          <a href="#" download class="btn-primary btn-sm btn-spread" id="modalDownload">Download File</a>
+          <button type="button" class="btn-outline btn-sm btn-spread" id="modalFooterClose">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
